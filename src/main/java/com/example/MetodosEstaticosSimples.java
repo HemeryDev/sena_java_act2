@@ -3,6 +3,8 @@ package com.example;
 public class MetodosEstaticosSimples {
     public static void ejemploDeclaracionLlamada() {
         // TODO
+
+        
     }
 
     public static void ejemploPasoParametros(String nombre) {
